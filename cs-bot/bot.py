@@ -59,13 +59,6 @@ else:
 optimizer = optim.Adam(model.parameters(), lr=0.003)
 criterion = nn.CrossEntropyLoss()
 
-samps = [
-    ("what's going on here?", "Looks like u wound up in the wrong server bro. We don't accept lost causes XD"),
-    ("I failed the test", "Bro just got the fattest L of the week"),
-    ("good morning guys", "good morning son"),
-    ("send private shit", "FBI open up, we got a brave one here"),
-    ("i'm bored", "same bro, existence alone is a pain"),
-]
 
 snipes = {}
 edits = {}
